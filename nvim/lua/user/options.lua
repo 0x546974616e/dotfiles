@@ -58,6 +58,9 @@ vim.opt.expandtab = true
 -- Disable default Python indentation (:help ft-python-plugin).
 vim.g.python_recommended_style = 0
 
+-- Disable default Rust indentation (:help ft-rust).
+vim.g.rust_recommended_style = 0
+
 -- Minimal number of screen lines to keep above and below the cursor.
 vim.opt.scrolloff = 4 -- 8
 
